@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+} 
+body { 
+    /* background-color: #90e0ef; */
+    background-color: black;
+}
+#head1 {
+    text-align: center;
+    padding: 5px;
+    color: white; 
+    border-bottom: 5px solid white;
+} 
+.stopwatch {
+    height: 300px;
+    width: 450px;
+    border-radius: 10px;
+    margin: auto;
+    /* background-color: white; */
+    /* border: 10px solid white; */
+    padding: 25px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+
+}
+#head2 {
+    text-align: center;
+    font-size: 40px;
+}
+#head3 {
+    margin-top: 20px;
+    font-size: 25px;
+    color: rgb(252, 92, 6);
+    text-align: center;
+    text-decoration: underline;
+}
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.flex {
+    display: flex;
+}
+.btns {
+    height: 120px;
+    width: 120px;
+    background-color: black;
+    font-weight: 700;
+    font-size: large;
+    border: none;
+    color: rgb(252, 92, 6);
+    border-radius: 50%;
+    box-shadow: 0px 0px 25px rgba(252, 92, 6);
+}
+.laps {
+    margin-top: 10px;
+}
+
+.display {
+    /* align-items: center; */
+    justify-content: center;
+    color: rgb(252, 92, 6);
+    /* font-size: 35px; */
+    height: 90px;
+    gap: 25px;
+    width: 400px;
+}
+
+.display h1 {
+    font-size: 35px;
+}
+
+#lapList {
+    color: rgb(252, 92, 6);
+    font-weight: bolder;
+    font-size: 20px;
+    /* height: 200px; */
+    /* overflow-y: scroll; */
+}
+
+.btns:hover {
+    cursor: pointer;
+    color: black;
+    background-color: rgb(252, 92, 6);
+}
+
+#hr,#min,#sec,#milli {
+    height: 100px;
+    width: 100px;
+
+}
+
